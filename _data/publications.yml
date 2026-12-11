@@ -1,18 +1,20 @@
 - title: "Routing in Line Networks with Handling Times"
-  authors: "**Gabriel Deza**, Tal Raviv, Michal Tzur"
-  venue: "Accepted to Transportation Science"
+  authors: "**Gabriel Deza**, Michal Tzur, Tal Raviv"
+  venue: "Transportation Science, published online November 11, 2026"
   year: 2026
-  status: "Accepted"
+  status: "Published"
   image: /assets/images/papers/routing-line-networks.png
   links:
+    - label: Journal
+      url: https://doi.org/10.1287/trsc.2026.0039
     - label: arXiv
       url: https://arxiv.org/abs/2610.01666
 
 - title: "Optimizing Service Fees and Driver Payments for Restaurant Food Delivery"
   authors: "**Gabriel Deza**, Candace Yano"
-  venue: "Submitted, 2025"
+  venue: "Under review at MSOM, 2025"
   year: 2025
-  status: "Submitted"
+  status: "Under review"
   image: /assets/images/papers/food-delivery-fees.png
 
 - title: "Learning to Fold Real Garments with One Arm: A Case Study in Cloud-Based Robotics Research"
